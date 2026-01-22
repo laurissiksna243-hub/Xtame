@@ -1,0 +1,2 @@
+# Xtame
+Multi ģenētiska sistema
